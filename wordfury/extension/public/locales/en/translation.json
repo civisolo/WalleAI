@@ -1,0 +1,13 @@
+{
+    "general":"General",
+    "sidebarIcon": "Sidebar Icon",
+    "sidebarIconAlwaysShow": "Always Display",
+    "sidebarIconAlwaysShowDesc": "The easiest way to access Walle",
+    "sidebarIconDesc": "Access the Walle sidebar by clicking the icon in the bottom right corner",
+    "disableSidebarIconWebsites": "List of websites where Sidebar Icon are disabled",
+    "disableConfirmTitle": "Disable ConfirmTitle",
+    "disableConfirm1": "Disable until next visit",
+    "disableConfirm2": "Disable for this site",
+    "disableConfirm3": "Disable globally",
+    "disableConfirmTip": "* You can re-enable in <1>Options</1>."
+}

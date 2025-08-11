@@ -1,0 +1,30 @@
+/.history/
+/.node_modules/
+node_modules/
+node_modules/*
+amazon_reviews/
+uploads/
+__pycache__/
+.idea/
+.DS_Store
+/tmp/
+*.local
+/vector_file
+/.vscode
+/public/dalle3
+/wordfury/web/
+# added: env files and secrets
+.env
+.env.local
+.env.*
+!.env.example
+AuthKey.p8
+wordfury/android/key.properties
+wordfury/ios/Runner/GoogleService-Info.plist
+**/GoogleService-Info.plist
+**/google-services.json
+# added: build artifacts
+wordfury/build/
+wordfury/.dart_tool/
+wordfury/.flutter-plugins
+wordfury/.flutter-plugins-dependencies

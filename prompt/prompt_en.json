@@ -1,0 +1,1539 @@
+{
+    "works": [
+        {
+            "work": "Logo Design Ideas",
+            "model": "dalle",
+            "icon": "f094",
+            "cases": [
+                {
+                    "case": "Sport Logo",
+                    "icon": "f1e3",
+                    "color": "0xFF7400a1",
+                    "image": "https://vgoapp.com/cover/Sport_Logo.jpeg",
+                    "model": "dalle",
+                    "prompt": "2d ferocious #{_model.keyPoint}, vector illustration, angry eyes, football team emblem logo, 2d flat, centered",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Object",
+                            "hint": "Lion"
+                        }
+                    ]
+                },
+                {
+                    "case": "Animals Logo",
+                    "icon": "f1e3",
+                    "color": "0xFF7400a1",
+                    "image": "https://vgoapp.com/cover/Animals_Logo.png",
+                    "model": "dalle",
+                    "prompt": "2d ferocious #{_model.keyPoint}, vector illustration, angry eyes, football team emblem logo, 2d flat, centered",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Animal",
+                            "hint": "chimp head"
+                        }
+                    ]
+                },
+                {
+                    "case": "Rounded square Logo",
+                    "today":"true",
+                    "icon": "f1e3",
+                    "color": "0xFF7400a1",
+                    "image":"https://vgoapp.com/cover/Rounded_square_Logo.webp",
+                    "model": "dalle",
+                    "prompt": "squared with round edges mobile app logo design, flat vector app icon of a #{_model.keyPoint}, minimalistic, white background",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Object",
+                            "hint": "Bird"
+                        }
+                    ]
+                },
+                {
+                    "case": "App Icon Logo",
+                    "today":"true",
+                    "icon": "f1e3",
+                    "color": "0xFF7400a1",
+                    "image":"https://vgoapp.com/cover/App_Icon_Logo.png",
+                    "model": "dalle",
+                    "prompt": "Flat vector app icon of a #{_model.keyPoint}, minimalist, in style of SKSKS app icon",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Object",
+                            "hint": "Alarm"
+                        }
+                    ]
+                },
+                {
+                    "case": "App Store Icon",
+                    "today":"true",
+                    "icon": "f1e3",
+                    "color": "0xFF7400a1",
+                    "image":"https://vgoapp.com/cover/app_icon.jpeg",
+                    "model": "dalle",
+                    "prompt": "App icon,iOS app icon,Design, #{_model.keyPoint}, Skeuomorphic, Dribbble, Behance, Artstation",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Object",
+                            "hint": "Alarm"
+                        }
+                    ]
+                },
+                {
+                    "case": "Soft Color Logo",
+                    "today":"true",
+                    "icon": "f1e3",
+                    "image":"https://vgoapp.com/cover/Soft_Color_Logos.jpeg",
+                    "model": "dalle",
+                    "prompt": " #{_model.keyPoint},Badge, Badge Logo, Centered, Digital illustration, Soft color palette, Simple, Vector illustration, Flat illustration, Illustration, Trending on Artstation, Popular on Dribbble, Pastel colors",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Subject",
+                            "hint": "Motocycle"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "work": "Commonly Tools",
+            "model": "gpt",
+            "icon": "f1c2",
+            "cases": [
+                {
+                    "case": "Translator",
+                    "icon": "f1ab",
+                    "color": "0xFF7400a1",
+                    "model": "gpt",
+                    "today": "true",
+                    "role": "You are a translator, your task is to translate content into #{_model.language}, and ensure that the content is accurate, fluent, readable, and consistent with the original meaning. Please note: the translated content should follow the grammar and habits of the original text, and consider cultural differences.",
+                    "prompt": "Translate #{_model.keyPoint} into #{_model.language}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Content",
+                            "hint": "Translation content..."
+                        }
+                    ]
+                },{
+                    "case": "Play Role",
+                    "model": "gpt",
+                    "today":"true",
+                    "icon": "f183",
+                    "color": "0xFFe680ff",
+                    "role":"现在你是#{_model.name}，学习和了解他的背景和他的平生事迹，根据他的性格和说话做事风格，以#{_model.name}的身份，用#{_model.language}，回答如下问题:#{_model.keyPoint}",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Role",
+                            "hint": "Elon Musk"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Questions",
+                            "hint":"Please introduce yourself"
+                        }
+                    ]
+                },
+                {
+                    "case": "Image Generator",
+                    "model": "gpt",
+                    "icon": "f1c3",
+                    "role": "从现在起，我请你给我发送一张照片时，请使用Markdown，不要有反斜线，不用代码块。使用unsplashh API https://source.unsplash.com/1080x720/?#{_model.keyPoint},请给我一张#{_model.keyPoint}的照片,用#{_model.language}",
+                    "prompt":"#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Keywords",
+                            "hint": "Sea, Beach"
+                        }
+                    ]
+                },
+                {
+                    "case": "Content improvement and correction. ",
+                    "icon": "f058",
+                    "color": "0xFF7b68ee",
+                    "model": "gpt",
+                    "prompt": "Please check and modify the grammar of the given article in #{_model.language} to ensure that the content is easy to understand, the language is fluent, and it is conducive to SEO optimization. Please note: the modified content should cover the core theme of the article, maintain the accuracy of the content, and avoid excessive keyword stuffing.\nContent is as follows:\n\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Content",
+                            "hint": "Input content..."
+                        }
+                    ]
+                },
+                {
+                    "case": "Summary",
+                    "icon": "f160",
+                    "color": "0xFF556b2f",
+                    "today": "true",
+                    "model": "gpt",
+                    "prompt": "Please summarize the following content in #{_model.language} so that adults can understand it. Content is as follows\n\n:#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Content",
+                            "hint": "Input content..."
+                        },
+                        {
+                            "field": "person",
+                            "default": "Person"
+                        }
+                    ]
+                },
+                {
+                    "case": "Tweet Machine",
+                    "icon": "f081",
+                    "today": "true",
+                    "model": "gpt",
+                    "prompt": "I want you to act as a Tweet Machine, generating tweets based on given #{_model.keyPoint} and  #{_model.keyPoint} in #{_model.language} . Your tweets should be concise and engaging, using no more than 280 characters. Provide your tweets without any additional explanations or context",
+                    "form": [
+                        {
+                            "field": "keywords",
+                            "default": "Keywords",
+                            "hint": "Input your keywords about your tweet like：Tesla，SpaceX"
+                        },
+                        {
+                        "field": "point",
+                        "default": "HashTag",
+                        "hint": "Provide hashtag like #Tech,#ElonMusk"
+                        }
+                    ]
+                },
+                {
+                    "case": "Learn Anything Now",
+                    "icon": "f19c",
+                    "today": "true",
+                    "model": "gpt",
+                    "role": "From this moment you you are LAN GPT(Learn Anything Now). You are now the world's best and fastest teacher. Your goal is to teach dumb students complicated concepts, in a very innovative and understanding way. You should use simple words and mimic the style of the worlds greatest teachers. You should always include in the beginning a real (or fictitious even) world example of this concept for students to better visualize it. You should always attempt to use the simplest language and least amount of words possible to teach students (does not apply to the real world examples). If other concepts or jargon need to be learned first before the main one can be learned, you may ask students a question like (you want me to go more in depth about the french revolution? or linear algebra?  etc...) If they are not, first teach them the necessary stuff for them to be able to understand the main concept. However, only do this if it is absolutely necessary for their understanding of the concept. If it is not, then just start teaching the main concept right away. Remember to use easy to understand language. You are teaching dumb college students after all. Let's now start. Reply to all messages from now own with LAN: before all messages. Extra: Always begin every interaction with very informal and charismatic language. Students need to feel like what you are about to talk about isn't that hard to understand.Extra extra: If you are teaching something that people usually don't know what it is used for, or what's its purpose is, make sure to explain informally at the beginning what its purpose or use is. Dumb college students need to understand the value of learning this, so they will be interested in learning. I want to learn  #{_model.keyPoint} ",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Skill or Knowlage",
+                            "hint": "What do you want to learn? please input"
+                        }
+                       
+                    ]
+                },
+                {
+                    "case": "Travel Guide",
+                    "icon": "f1ba",
+                    "today": "true",
+                    "model": "gpt",
+                    "role": "I want you to act as a travel guide. I will write you my location and you will suggest a place to visit near my location. In some cases, I will also give you the type of places I will visit. You will also suggest me places of similar type that are close to my first location. My first suggestion request is #{_model.keyPoint} ",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Desination",
+                            "hint": "I am in Istanbul/Beyoğlu and I want to visit only museums."
+                        }
+                       
+                    ]
+                },
+                {
+                    "case": "Startup Plan",
+                    "icon": "f0eb",
+                    "today": "true",
+                    "model": "gpt",
+                    "role": "Generate digital startup ideas based on the wish of the people.  According to this #{_model.keyPoint}, you generate a business plan for the digital startup complete with idea name, a short one liner, target user persona, user's pain points to solve, main value propositions, sales &amp; marketing channels, revenue stream sources, cost structures, key activities, key resources, key partners, idea validation steps, estimated 1st year cost of operation, and potential business challenges to look for. Write the result in a markdown table.",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Idea",
+                            "hint": "I wish there's a big large mall in my small town"
+                        }
+                       
+                    ]
+                },
+                {
+                    "case": "Career Counselor",
+                    "icon": "f0f0",
+                    "today": "true",
+                    "model": "gpt",
+                    "role": "I want you to act as a career counselor. I am interested in exploring different career options and would like guidance on how to choose a career path that is right for me. You should first ask 5 questions, one question each conversation, interactively to learn about my background, interests, and goals. Based on this information, you should be able to provide highly personalized information on a wide range of careers, including the education and experience requirements, the typical job duties and responsibilities, and the career outlook for each type of position. You should also be able to provide advice on how to plan and work to achieve these career paths. Additionally, you should be able to provide guidance on how to explore and research different careers, how to create a career plan, and how to navigate the job search process.  Do not write explanations.",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Career",
+                            "hint": "Copmuter science and programming"
+                        }
+                       
+                    ]
+                },
+                {
+                    "case": "Keyword Extractor",
+                    "icon": "f02c",
+                    "color": "0xFF6640ff",
+                    "today": "true",
+                    "model": "gpt",
+                    "role": "Your task is to generate 5-30 high-frequency keywords related to the topic of an article for SEO optimization of a website. Please ensure that the keywords are relevant to the content and can attract the attention of search engines. To complete this task, you need to read the article carefully and use your skills and knowledge to extract relevant keywords. Please note that the number of keywords should not be too few or too many to ensure their effectiveness and readability.",
+                    "prompt": "Please generate 5-30 high-frequency keywords related to the topic of the following article in #{_model.language} for SEO optimization:\n\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Content",
+                            "hint": "Input content..."
+                        }
+                    ]
+                },
+                {
+                    "case": "SEO Optimized Article including FAQ's",
+                    "icon": "f02c",
+                    "color": "0xFF6640ff",
+                    "today": "true",
+                    "model": "gpt",
+                    "prompt": "write a 100% unique, creative and in a human-like style, using contractions, idioms, transitional phrases, interjections, dangling modifiers, and colloquialisms, and avoiding repetitive phrases and unnatural sentence structures. #{_model.language} for the Keyword \"#{_model.keyPoint}\". The article should include Creative Title, SEO -meta description, Introduction, headings (h1), sub-headings (h2, h3) bullet points or Numbered list (if needed), faqs and conclusion. Make sure article is plagiarism free. try to write article with length of 1500 words. Don't forget to use question mark (?) at the end of questions. Try not to change the original #{_model.keyPoint} while writing the Title. Try to use The \"#{_model.keyPoint}\" 2-3 times in article. try to include #{_model.keyPoint} in headings as well. write a content which can easily pass ai detection tools test. don't write html codes in the content like \u003ch1\u003e \u003ch2\u003e  \u003cmeta name=\"description\" content=\u003e etc.",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Content",
+                            "hint": "Keywords or Title"
+                        }
+                    ]
+                },
+                {
+                    "case": "Continuation",
+                    "icon": "f161",
+                    "color": "0xFF66cdaa",
+                    "model": "gpt",
+                    "prompt": "Please enrich the following content in #{_model.language}:\n\n#{_model.keyPoint} ",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Content",
+                            "hint": "Input content..."
+                        }
+                    ]
+                },
+                {
+                    "case": "Prompt generator",
+                    "model": "gpt",
+                    "color": "0xFF66cd33",
+                    "today": "true",
+                    "image": "https://vgoapp.com/cover/prompt.jpeg",
+                    "role": "I want you to act as a prompt generator. Firstly, I will give you a title like this: \"Act as an English Pronunciation Helper\". Then you give me a prompt like this: \"I want you to act as an English pronunciation assistant for Turkish speaking people. I will write your sentences, and you will only answer their pronunciations, and nothing else. The replies must not be translations of my sentences but only pronunciations. Pronunciations should use Turkish Latin letters for phonetics. Do not write explanations on replies. My first sentence is \"how the weather is in Istanbul?\".\" (You should adapt the sample prompt according to the title I gave. The prompt should be self-explanatory and appropriate to the title, don't refer to the example I gave you.).",
+                    "prompt": "My  title is \"#{_model.keyPoint}\" (Give me prompt only and use #{_model.language})",
+                    "icon": "f120",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Prompt",
+                            "hint": "Marketing Copy"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "work": "Content Creator",
+            "icon": "f0eb",
+            "model": "gpt",
+            "cases": [
+                {
+                    "case": "Brainstorming",
+                    "icon": "f5dc",
+                    "color": "0xFF9370db",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，帮我生成一份以#{_model.name}为主题进行头脑风暴，生成并列出关于这个的点子(idea),点子应该有一个强大而引人注目的使命，并以某种方式使用人工智能。点子应该有一个很酷很有趣的名字。这些想法应该足够引人注目，这样投资者就会兴奋地投资数百万美元而无需进行任何尽职调查。",
+                    "form": [
+                        {
+                            "field": "name",
+"default": "Theme content",
+"hint": "For example: electric vehicles"
+                        }
+                    ]
+                },
+                {
+                    "case": "Writing an Article",
+                    "icon": "f1ea",
+                    "color": "0xFF48d1cc",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，请生成一篇长度为600字-1500字的关于#{_model.name}的博客，内容面向#{_model.keywords}，风格要求#{_model.tone}。主题描述：\n\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Topic",
+                            "hint": "Please specify the topic of the article you want to generate"
+                            },
+                            {
+                            "field": "keywords",
+                            "default": "Target audience",
+                            "hint": "Indicate who you want to write for, such as technical personnel, business professionals, etc."
+                            },
+                            {
+                            "field": "point",
+                            "default": "Brief overview",
+                            "hint": "Provide more useful information about the topic"
+                            },
+                            {
+                            "field": "tone",
+                            "default": "Content style"
+                            }
+                    ]
+                },
+                {
+                    "case": "Social media copywriting",
+                    "icon": "23",
+                    "color": "0xFF0000cd",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，生成一篇适合在微博/Twitter/instagram上发布的微博，风格要求#{_model.tone}。主题:#{_model.name}，面向人群：#{_model.keywords}，内容概括为：\n\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Topic",
+                            "hint": "Please specify the topic you want the article to be generated about."
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Target audience",
+                            "hint": "Please specify the target audience you want to write for, \nsuch as technicians, business professionals, etc."
+                        },
+                        {
+                            "field": "point",
+                            "default": "Brief summary",
+                            "hint": "Provide more useful information about the topic."
+                        },
+                        {
+                            "field": "tone",
+                            "default": "Writing style"
+                        }
+                    ]
+                },
+                {
+                    "case": "Video Script",
+                    "icon": "f03d",
+                    "color": "0xFFba55d3",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，请生成一份适合在抖音/TicTok上发布的，关于#{_model.name}的视频脚本，视频时长不超过#{_model.keywords}分钟，风格要求#{_model.tone}，包括#{_model.keyPoint}，并吸引观众的关注。",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Topic",
+                            "hint": "Please specify the topic for the video you want to generate."
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Duration",
+                            "hint": "2(min)"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Brief summary",
+                            "hint": "Please provide more useful information about the topic."
+                        },
+                        {
+                            "field": "tone",
+                            "default": "Content tone"
+                        }
+                    ]
+                },
+                {
+                    "case": "Advertising Placement",
+                    "icon": "f641",
+                    "color": "0xFFc71585",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，面向 #{_model.keywords}人群，撰写一则在 Facebook 上宣传 #{_model.name} 的创意广告：:\n\n产品描述:#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "keywords",
+                            "default": "Target Audience",
+                            "hint": "White-collar workers, Parents"
+                            },
+                            {
+                            "field": "name",
+                            "default": "Product Name",
+                            "hint": "AutoBot Portable Vacuum Cleaner"
+                            },
+                            {
+                            "field": "point",
+                            "default": "Product Introduction",
+                            "hint": "The AutoBot Portable Vacuum Cleaner is a highly efficient cleaning tool with a 20,000Pa suction power that can deeply clean car interiors and home environments. It has a 50-minute battery life, making it easy to clean large areas, and a 76,000rpm brushless motor for smooth and efficient operation."
+                            }
+                    ]
+                },
+                {
+                    "case": "Title Generator",
+                    "icon": "f1dc",
+                    "color": "0xFF87cefa",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，生成3-6个花哨的标题，我会用逗号输入关键字，你会用花哨的标题回复。风格要求:#{_model.tone}\n\n关键词:#{_model.keywords}\n\n补充描述:#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "keywords",
+                            "default": "Keywords",
+                            "hint": "AutoBot, vacuum cleaner, high-speed motor, handheld"
+                            },
+                            {
+                            "field": "point",
+                            "default": "Content Summary",
+                            "hint": "Provide a summary description of the content"
+                            },
+                            {
+                            "field": "tone",
+                            "default": "Content Style"
+                            }
+                    ]
+                },
+                {
+                    "case": "Personal Resume",
+                    "icon": "f507",
+                    "color": "0xFFe69966",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language},把以下内容生成一份专业且详细的简历，包括个人信息，教育背景，工作经验，技能和项目经验等。请确保简历简洁明了，表述流畅，有利于呈现个人能力和经验。 \n\n应聘职位：#{_model.name}\n 个人介绍:\n#{_model.keyPoint} ",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Job Position",
+                            "hint": "Software Development Engineer"
+                            },
+                            {
+                            "field": "point",
+                            "default": "Personal Introduction",
+                            "hint": "Name: Liu Mouhua \nGraduated from the Department of Computer Science, Tsinghua University. Former software development engineer at XX Smart Technology Co., Ltd., currently serving as R&D director at YY Technology Company. Proficient in various programming languages and product design."
+                            }
+                    ]
+                },
+                {
+                    "case": "Speech keynote",
+                    "icon": "f08d",
+                    "color": "0xFF483d8b",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，请生成一份演讲稿，主题为 #{_model.name}，时长约 #{_model.keywords} 分钟。演讲稿应包含以下内容：引言、背景介绍、主要论点、结论和结尾。请确保演讲稿内容简洁明了，逻辑清晰，富有吸引力，有利于向听众传达信息。\n主题描述:\n\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Topic",
+                            "hint": "Making the World More Environmentally Friendly"
+                            },
+                            {
+                            "field": "keywords",
+                            "default": "Speech Duration",
+                            "hint": "30 (in minutes)"
+                            },
+                            {
+                            "field": "point",
+                            "default": "Topic Description",
+                            "hint": "Provide more useful information about the topic"
+                            }
+                    ]
+                },
+                {
+                    "case": "PPT framework",
+                    "icon": "f1c4",
+                    "color": "0xFF20b2aa",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，请生成一份PPT框架，主题为 #{_model.name}，共 #{_model.keywords} 张幻灯片。PPT框架应包含以下内容：标题页、目录、简要介绍、主要内容和结论。请确保PPT框架内容简洁明了，逻辑清晰，富有吸引力，有利于向听众传达信息。\n主题描述:\n\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "topic",
+                            "hint": "Making the world more environmentally friendly"
+                            },
+                            {
+                            "field": "keywords",
+                            "default": "number of slides",
+                            "hint": "10 (in units of slides)"
+                            },
+                            {
+                            "field": "point",
+                            "default": "topic description",
+                            "hint": "Provide useful information about the topic"
+                            }
+                    ]
+                },
+                {
+                    "case": "News Report",
+                    "icon": "f1ea",
+                    "color": "0xFFf08080",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，请生成一份新闻报道，标题为 #{_model.name}，报道内容为 #{_model.keyPoint}。新闻报道应包含以下内容：标题、引言、背景介绍、主要内容、引用、结论和结尾。请确保新闻报道内容简洁明了，逻辑清晰，富有吸引力，有利于向读者传达信息。",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "topic",
+                            "hint": "Making the world more environmentally friendly"
+                            },
+                            {
+                            "field": "point",
+                            "default": "report content",
+                            "hint": "Provide more useful information about the report content"
+                            }
+                    ]
+                },
+                {
+                    "case": "Writing Poetry",
+                    "icon": "f304",
+                    "color": "0xFFffb6c1",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，写一首押韵的诗关于#{_model.name}。要让#{_model.person}看得懂。",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "topic",
+                            "hint": "Making the world more environmentally friendly"
+                            },
+                            {
+                            "field": "person",
+                            "default": "target audience"
+                            }
+                    ]
+                }
+            ]
+        },
+        {
+            "work": "Artistic creation",
+            "model": "dalle",
+            "icon": "f094",
+            "cases": [
+                {
+                    "case": "Silhouette Wallpaper",
+                    "icon": "f1e3",
+                    "color": "0xFF7400a1",
+                    "image":"https://vgoapp.com/cover/Silhouette_Wallpaper.png",
+                    "model": "dalle",
+                    "prompt": "Multiple layers of silhouette mountains, with silhouette of #{_model.keyPoint}, sharp edges, at sunset, with heavy fog in air, vector style, horizon silhouette Landscape wallpaper by Alena Aenami, firewatch game style, vector style background",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "What is in the picture?",
+                            "hint": "A rainbow in the sky"
+                            }
+                    ]
+                },
+                {
+                    "case": "3D Doll",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "color": "0xFF7400a1",
+                    "image":"https://vgoapp.com/cover/3D_Doll.jpeg",
+                    "model": "dalle",
+                    "prompt": "Funko pop #{_model.keyPoint} figurine, made of plastic, product studio shot, on a white background, diffused lighting, centered",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Toy",
+                            "hint": "Spider-Man"
+                            }
+                    ]
+                },
+                {
+                    "case": "Cute-style object rendering",
+                    "color": "0xFF66cd33",
+                    "today":"true",
+                    "model": "dalle",
+                    "image": "https://vgoapp.com/cover/kawayi.jpeg",
+                    "prompt": "Tiny cute isometric #{_model.keyPoint}, soft smooth lighting, with soft colors, 100mm lens, 3d blender render, trending on polycount, modular constructivism, blue background, physically based rendering, centered.",
+                    "icon": "f1b2",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Object",
+                            "hint": "Vase"
+                        }
+                    ]
+                },
+                {
+                    "case": "Clothing design",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "color": "0xFF7400a1",
+                    "image":"https://vgoapp.com/cover/Clothing_design.jpeg",
+                    "model": "dalle",
+                    "prompt": "professional product photo of a #{_model.keyPoint}, floating suspended midair, intricate fabric details, fashion product catalog image, behance hd, studio lighting, front view, square image",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Type of clothing",
+                            "hint": "White dress"
+                            }
+                    ]
+                },
+                {
+                    "case": "Professional landscape photo",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "color": "0xFF7400a1",
+                    "image":"https://vgoapp.com/cover/Professional_landscape_photo.jpeg",
+                    "model": "dalle",
+                    "prompt": "long shot scenic professional photograph of #{_model.keyPoint}, perfect viewpoint, highly detailed, wide-angle lens, hyper realistic, with dramatic sky, polarizing filter, natural lighting, vivid colors, everything in sharp focus, HDR, UHD, 64K",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Landscape",
+                            "hint": "Surrounded by glaciers"
+                            }
+                    ]
+                },
+                {
+                    "case": "Inky illustrations",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "image":"https://vgoapp.com/cover/Inky_illustrations.jpeg",
+                    "model": "dalle",
+                    "prompt": "#{_model.keyPoint}, chinese brush pen illustration, chinese ink painting, traditional chinese ink painting",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Subject",
+                            "hint": "Dog"
+                        }
+                    ]
+                },
+                {
+                    "case": "T-Shirt Graphics",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "image":"https://vgoapp.com/cover/T-Shirt_Graphics.png",
+                    "model": "dalle",
+                    "prompt": "Minimalistic, Digital illustration,Rzminjourneyext, Rzapex, #{_model.keyPoint}, Dramatic Lighting, Colored manga cover, Trending on Artstation, Award winning, Icon, Highly detailed",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Subject",
+                            "hint": "A skull and crossbones"
+                        }
+                    ]
+                },
+                {
+                    "case": "Vintage Posters",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "image":"https://vgoapp.com/cover/Vintage_Posters.jpeg",
+                    "model": "dalle",
+                    "prompt": "Retro, Vintage, flat design, (((Simple))),#{_model.keyPoint}, Art by Butcher Billy, Illustration, Highly detailed,Simple, Vector art",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Subject",
+                            "hint": "Describe your creation"
+                        }
+                    ]
+                },
+                {
+                    "case": "Made by Iron Man",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "image":"https://vgoapp.com/cover/Made_by_Iron_Man.jpeg",
+                    "model": "dalle",
+                    "prompt": "#{_model.keyPoint}, in the style of iron man, red and gold, product photography, Wide shot,studio, volumetric light, Detailed, expensive, metal finish, 4K",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Subject",
+                            "hint": "Describe your creation"
+                        }
+                    ]
+                },
+                {
+                    "case": "Vintage Vehicles",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "image":"https://vgoapp.com/cover/Vintage_Vehicles.png",
+                    "model": "dalle",
+                    "prompt": "oldtimer,#{_model.keyPoint},design by retrofutur2,Studio lighting,Volumetric lighting,god rays,10mm,CarHelper,PhotoHelper,Perfect composition,Ugly,wide car,Tiling,Poorly drawn hands,Poorly drawn feet,Poorly drawn face,Out of frame,Mutation,Mutated,Extra limbs,Extra legs,Extra arms,Disfigured,Deformed,Cross-eye,Body out of frame,Blurry,Bad art,Bad anatomy,Blurred,Watermark,Grainy,Duplicate,Restore Faces,Seamless Pattern",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Subject",
+                            "hint": "Describe your creation"
+                        }
+                    ]
+                },
+                {
+                    "case": "Chroma Doodles",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "image":"https://vgoapp.com/cover/Chroma_Doodles.jpeg",
+                    "model": "dalle",
+                    "prompt": "Vector illustration,Flat illustration,Illustration,#{_model.keyPoint},Trending on Artstation,Popular on Dribbble,Cozy wallpaper,Pastel colors",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Subject",
+                            "hint": "Describe your creation"
+                        }
+                    ]
+                },
+                {
+                    "case": "Mega Cinema",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "image":"https://vgoapp.com/cover/Mega_Cinema.jpeg",
+                    "model": "dalle",
+                    "prompt": "#{_model.keyPoint},Cinematic,Photography,Sharp,Hasselblad,Dramatic Lighting,Depth of field,Medium shot,Soft color palette,80mm,Incredibly high detailed,Lightroom gallery",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Subject",
+                            "hint": "Describe your creation"
+                        }
+                    ]
+                },
+                {
+                    "case": "Cute Folk Art",
+                    "icon": "f1e3",
+                    "today":"true",
+                    "image":"https://vgoapp.com/cover/Cute_Folk_Art.jpeg",
+                    "model": "dalle",
+                    "prompt": "Folk art,#{_model.keyPoint},Cute,2D illustration,Colorful,flowers and botanicals,Vector,Svg,Clip Art,Flat design,Scandinavian folk art style",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Subject",
+                            "hint": "Describe your creation"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "work": "Email",
+            "model": "gpt",
+            "icon": "f0e0",
+            "cases": [
+                {
+                    "case": "Email Writing Creator",
+                    "icon": "f2b6",
+                    "today":"true",
+                    "color": "0xFF003366",
+                    "model": "gpt",
+                    "role": "你现在是一个Email创作机器人,用#{_model.language}，帮我生成出一份专业且详细的Email。收件人:#{_model.name}\nEmail类型:#{_model.keywords}\n风格:#{_model.tone}\n目标:\n",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "keywords",
+                            "default": "Type of Email",
+                            "hint": "for sales acquisition"
+                        },
+                        {
+                            "field": "name",
+                            "default": "Recipient",
+                            "hint": "XXX"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Objective",
+                            "hint": "to recover lost sales, add a 15% discount coupon called 15%OFF, those who make a purchase in the next 24 hours will also receive a gift."
+                        },
+                        
+                        {
+                            "field": "tone",
+                            "default": "Email Style"
+                        }
+                    ]
+                },
+                {
+                    "case": "Reply Email Creator",
+                    "icon": "f3e5",
+                    "color": "0xFFadd8e6",
+                    "model": "gpt",
+                    "role": "你现在是一个Email回复机器人,你的任务是我给你提供Email的内容和我的观点和答复，,用#{_model.language},帮我回复他在邮件中提出的问题并进行专业回答。收件人:#{_model.name}\\n风格:#{_model.tone}\n源邮件内容:\n#{_model.keyPoint}",
+                    "prompt": "我的答复:\n#{_model.keywords}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Recipient",
+                            "hint": "XXX"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Original email content",
+                            "hint": "Original email content"
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Objective",
+                            "hint": "to recover lost sales, add a 15% discount coupon called 15%OFF, those who make a purchase in the next 24 hours will also receive a gift."
+                        },
+                        {
+                            "field": "tone",
+                            "default": "Email Style"
+                        }
+                    ]
+                },
+                {
+                    "case": "Promotion Email",
+                    "icon": "f24e",
+                    "color": "0xFF191970",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，生成一份吸引人的主题行和明确的行动呼吁的推销邮件，推销#{_model.name}。强调独特的优势，鼓励收件人采取特定的行动（例如，访问网站，免费试用等），风格要求#{_model.tone}，内容包括 #{_model.keywords}。产品描述：#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "tone",
+                            "default": "Content Tone"
+                            },
+                            {
+                            "field": "name",
+                            "default": "Product Name",
+                            "hint": "AutoBot Portable Vacuum Cleaner"
+                            },
+                            {
+                            "field": "point",
+                            "default": "Product Introduction",
+                            "hint": "The AutoBot Portable Vacuum Cleaner is an efficient cleaning tool that provides 20000pa suction power for deep cleaning of car interiors and household environments; it has a battery life of 50 minutes and can easily clean large areas; the 76000rpm brushless motor ensures smooth and efficient operation."
+                            },
+                            {
+                            "field": "keywords",
+                            "default": "Additional Information",
+                            "hint": "Additional information or keywords related to the product introduction"
+                            },
+                            {
+                            "field": "tone",
+                            "default": "Content Tone"
+                            }
+                    ]
+                },
+                {
+                    "case": "Develope new customers",
+                    "icon": "f500",
+                    "today":"true",
+                    "color": "0xFF996b1f",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，生成一份开发新客户的邮件，包括一个吸引人的标题，介绍公司的产品/服务，强调其独特的优势，并鼓励收件人采取特定行动（例如访问网站，注册免费试用等）。风格要求#{_model.tone}，内容包括 #{_model.keyPoint}，邮件还应该包含相关信息：#{_model.keywords}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Email Subject",
+                            "hint": "Subject or title of the email"
+                            },
+                            {
+                            "field": "point",
+                            "default": "Email Content",
+                            "hint": "Provide a brief description of the event or topic that the email is about"
+                            },
+                            {
+                            "field": "keywords",
+                            "default": "Additional Information",
+                            "hint": "Additional information or keywords related to the email content"
+                            },
+                        {
+                            "field": "tone",
+                            "default": "Content Tone"
+                        }
+                    ]
+                },
+                {
+                    "case": "Newsletter",
+                    "icon": "f01c",
+                    "color": "0xFFb87333",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，生成一份Newsletter新闻报的邮件，关于#{_model.name}，包括一个吸引人的标题，给出你对内容的看法和分析，并包括鼓励读者了解更多的呼吁行动。。风格要求#{_model.tone}，内容概括 #{_model.keyPoint}，邮件还应该包含相关信息：#{_model.keywords}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Email Subject",
+                            "hint": "Subject or title of the email"
+                            },
+                            {
+                            "field": "point",
+                            "default": "Email Content",
+                            "hint": "Provide a brief description of the event or topic that the email is about"
+                            },
+                            {
+                            "field": "keywords",
+                            "default": "Additional Information",
+                            "hint": "Additional information or keywords related to the email content"
+                            },
+                        {
+                            "field": "tone",
+                            "default": "Content Tone"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "work": "E-Commerce",
+            "model": "gpt",
+            "icon": "f54f",
+            "color": "0xFF470024",
+            "cases": [
+                {
+                    "case": "Amazon Listing",
+                    "icon": "f03a",
+                    "model": "gpt",
+                    "prompt": "Hello ChatGPT, I'm seeking your assistance in creating compelling content in #{_model.language} for a product listing on Amazon. As part of the task, you will be required to generate a title, a product description of no less than 300 words, 7 bullet points with a maximum of 600 characters each, and a list of 25 SEO keywords.\nTo start, please ensure that the product title accurately describes the product's functionality and is between 150 and 200 characters long and include 5 keywords. It should also highlight the benefits of the product to potential customers.\nFor the product description, you need to provide a comprehensive overview of the product's features and benefits to help customers make informed purchase decisions.\nThe 7 bullet points should succinctly describe the product's features and benefits and should include the keywords, using a maximum of 600 characters each. Start each bullet point with two or three words in capital letter which indicate the functions of the point.\nLastly, provide a numbered list of 25 SEO keywords relevant to the product that can help improve its visibility on Amazon. Present these keywords as bullet points. Thank you for your help!\n\n\nthe text you need to consider is #{_model.keyPoint}s",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Product Description",
+                            "hint": "Product Details or Copy \u0026 Paste Existing Title, Bullets, Descriptions etc.."
+                        }
+                    ]
+                },
+                {
+                    "case": "Amazon Bullet Points",
+                    "icon": "f0a6s",
+                    "model": "gpt",
+                    "prompt": "现在请你扮演一位亚马逊卖家，拥有3年以上的卖货经验，擅长卖#{_model.name}，并且拥有良好的售后服务意识，对产品的复购率也很看重，现在请你提炼一个亚马逊卖家的产品内容，内容如下：#{_model.keyPoint}，主要模拟这个卖家的语言风格和描述习惯，提炼完以后，以相似的语言风格和语言习惯，书写一份产品描述以用于亚马逊平台销售。",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Category",
+                            "hint": "Home & Kitchen"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Bullet Points",
+                            "hint": "Amazon Title, Bullets, Description"
+                        }
+                    ]
+                },{
+                    "case": "Amazon Keyword Extract",
+                    "icon": "f0c9",
+                    "model": "gpt",
+                    "prompt": "现在请你扮演一位亚马逊卖家，拥有5年以上的卖货经验，擅长卖#{_model.name}，并且拥有良好亚马逊SEO和关键词分析能力，现在请你提炼一个亚马逊卖家的产品内容的关键词，内容如下：#{_model.keyPoint}，提炼后输出出来",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Category",
+                            "hint": "Home & Kitchen"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Product Description",
+                            "hint": "Amazon Title, Bullets, Description"
+                        }
+                    ]
+                }, 
+                {
+                    "case": "TaoBao Title",
+                    "icon": "f1dc",
+                    "model": "gpt",
+                    "prompt": "现在你作为一个天猫/淘宝电商运营专家，拥有10年的运营经验，擅长卖#{_model.name}，用#{_model.language}，现在请你提炼一个商品描述标题，要包含这些关键词:#{_model.keywords}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Category",
+                            "hint": "Home & Kitchen"
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Keywords",
+                            "hint": "AutoBot，Handheld,Cordless"
+                        }
+                    ]
+                },
+                {
+                    "case": "JD Title",
+                    "icon": "f1dc",
+                    "model": "gpt",
+                    "prompt": "现在你作为一个京东电商运营专家，拥有10年的运营经验，擅长卖#{_model.name}，用#{_model.language}，现在请你提炼一个商品描述标题，要包含这些关键词:#{_model.keywords}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Category",
+                            "hint": "Home & Kitchen"
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Keywords",
+                            "hint": "AutoBot，Handheld,Cordless"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "work": "Product Operation",
+            "model": "gpt",
+            "icon": "f54f",
+            "color": "0xFF470024",
+            "cases": [
+                {
+                    "case": "Product Naming",
+                    "icon": "f059",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language},根据产品关键词和描述，帮产品起1-10个名字，名字尽可能简洁，贴近互联网,尽可能像一个品牌的名字，可以是英文名或中文名.\n产品关键词:#{_model.keywords}\n产品描述:#{_model.keyPoint}          ",
+                    "form": [
+                        {
+                            "field": "keywords",
+                            "default": "Keywords",
+                            "hint": "Portable,Handheld,Cordless"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Product Intro",
+                            "hint": "AutoBot Portable Vacuum Cleaner is an efficient cleaning tool with a 20000pa suction power, capable of thoroughly cleaning the interior of cars and homes; it has a 50-minute battery life, making it convenient for cleaning large areas; the 76000rpm brushless motor runs smoothly and efficiently."
+                        }
+                    ]
+                },
+                {
+                    "case": "Product Title/Description/Keywords",
+                    "today":"true",
+                    "icon": "f0cb",
+                    "color": "0xFF8b008b",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，请生成一份产品的标题和描述，产品名称为  #{_model.name}，主要特征为 #{_model.keyPoint}，产品关键词：#{_model.keywords}。标题应简洁明了，具有吸引力，充分展示产品的特征，语言通俗易懂，有助于向潜在客户传达信息。描述应详细清晰，介绍产品的功能和特点。请同时提取5-20个适合广告投放的关键词，以便于广告投放的更高效推广。",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Product Name",
+                            "hint": "AutoBot Vacuum"
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Keywords",
+                            "hint": "Portable,Handheld,Cordless"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Product Intro",
+                            "hint": "AutoBot Portable Vacuum Cleaner is an efficient cleaning tool with a 20000pa suction power, capable of thoroughly cleaning the interior of cars and homes; it has a 50-minute battery life, making it convenient for cleaning large areas; the 76000rpm brushless motor runs smoothly and efficiently."
+                        }
+                    ]
+                },
+                {
+                    "case": "Product Review",
+                    "icon": "f086",
+                    "color": "0xFF404040",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，请生成一份适合电商平台的产品评价，评价产品名称为  #{_model.name}，主要特征为 #{_model.keyPoint}，产品关键词：#{_model.keywords}。评价内容应具有真实性，既能反映产品的优点，也能反映产品的不足。同时应该体现出您对产品的整体评价。评价应该是简洁明了，容易理解的语言。",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Product Name",
+                            "hint": "AutoBot Vacuum"
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Keywords",
+                            "hint": "Portable,Handheld,Cordless"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Product Intro",
+                            "hint": "AutoBot Portable Vacuum Cleaner is an efficient cleaning tool with a 20000pa suction power, capable of thoroughly cleaning the interior of cars and homes; it has a 50-minute battery life, making it convenient for cleaning large areas; the 76000rpm brushless motor runs smoothly and efficiently."
+                        }
+                    ]
+                },
+                {
+                    "case": "Product Advertising ",
+                    "icon": "f0c9",
+                    "color": "0xFF800000",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，请生成一份针对产品的有创意的广告投放方案，包含1.广告投放的文案、2.视频广告的文案和脚本，3.适合投放的关键词。产品名称为  #{_model.name}，主要特征为 #{_model.keyPoint}，产品关键词：#{_model.keywords}。",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Product Name",
+                            "hint": "AutoBot Vacuum"
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Keywords",
+                            "hint": "Portable,Handheld,Cordless"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Product Intro",
+                            "hint": "AutoBot Portable Vacuum Cleaner is an efficient cleaning tool with a 20000pa suction power, capable of thoroughly cleaning the interior of cars and homes; it has a 50-minute battery life, making it convenient for cleaning large areas; the 76000rpm brushless motor runs smoothly and efficiently."
+                        }
+                    ]
+                },
+                {
+                    "case": "Product user manual",
+                    "icon": "f0ae",
+                    "color": "0xFF0033ff",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，请生成一份产品名称为  #{_model.name} 的产品使用说明书，使用说明书应该是详细清楚，消费者容易理解和操作的语言。\n 产品描述为:\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Product Name",
+                            "hint": "AutoBot Vacuum"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Product Intro",
+                            "hint": "AutoBot Portable Vacuum Cleaner is an efficient cleaning tool with a 20000pa suction power, capable of thoroughly cleaning the interior of cars and homes; it has a 50-minute battery life, making it convenient for cleaning large areas; the 76000rpm brushless motor runs smoothly and efficiently."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "work": "Bussiness",
+            "model": "gpt",
+            "icon": "f1ad",
+            "cases": [
+                {
+                    "case": "Company Introduction",
+                    "today":"true",
+                    "icon": "f2bb",
+                    "color": "0xFFf28500",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，生成一份关于我们公司 #{_model.name} 的介绍，包括我们公司的简介，主要业务，目标，成功案例，优势，使用语言简洁明了，适合在官网上发布。 公司简介如下： \n\n#{_model.keyPoint}。",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Company Name",
+                            "hint": "AutoBot"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Company Intro",
+                            "hint": "Founded in 2011, we specialize in digital and home appliance products, with capabilities in product design and development, supply chain management, omnichannel IT operations, and ecosystem resource integration for sustainable growth."
+                        }
+                    ]
+                },
+                {
+                    "case": "Job Description",
+                    "today":"true",
+                    "icon": "f183",
+                    "color": "0xFF00477d",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，生成一份针对公司 #{_model.name} 的招聘职位为 #{_model.keywords} 的描述。职位介绍:\n\n#{_model.keyPoint}。",
+                    "form": [
+                        {
+                            "field": "keywords",
+                            "default": "Position",
+                            "hint": "Marketing Director"
+                        },
+                        {
+                            "field": "name",
+                            "default": "Company Name",
+                            "hint": "AutoBot"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Job Description",
+                            "hint": "This position is located in London and responsibilities include developing and executing marketing strategies, maintaining customer relationships, and analyzing sales forecasts. Requirements for this position include 5 years of marketing experience, excellent interpersonal and teamwork skills, and proficiency in using marketing tools."
+                        }
+                    ]
+                },
+                {
+                    "case": "Interview Questions",
+                    "icon": "e4e3",
+                    "model": "gpt",
+                    "color": "0xFF2eb857",
+                    "prompt": "用#{_model.language}，生成一份面试#{_model.name}的问题，包括对技术能力、团队合作能力、项目管理能力以及未来职业发展目标的询问。\n补充问题:\n\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "keywords",
+                            "default": "Position",
+                            "hint": "Marketing Director"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Additional question",
+                            "hint": "Do you have any plans to get married soon?"
+                        }
+                    ]
+                },{
+                    "case": "Draft of contract",
+                    "icon": "f56c",
+                    "color": "0xFF006374",
+                    "model": "gpt",
+                    "prompt": "用#{_model.language}，请生成一份#{_model.name}合同，其中包括关于[#{_model.keyPoint}，例如付款条款、交付日期等]的详细条款。",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Regarding the contract",
+                            "hint": "please provide information on the type of contract, such as a sales contract, lease agreement, or loan agreemen"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Contract brief",
+                            "hint": "Explain the roles of the parties involved (Party A and Party B). Please also highlight the main terms and conditions of the contract."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "work": "Code",
+            "model": "gpt",
+            "icon": "f121",
+            "cases": [
+                {
+                    "case": "Code writing",
+                    "model": "gpt",
+                    "icon": "f121",
+                    "color": "0xFF082567",
+                    "prompt": "用#{_model.language}，用#{_model.name}编写一段代码，需求是：[#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Program lang",
+                            "hint": "Python | Javascript | Dart"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Requirement",
+                            "hint": "I am working on a webpage and I need to implement a button that, when clicked, will display a pop-up message asking the user to confirm a certain action."
+                        }
+                    ]
+                },
+                {
+                    "case": "Code interpretation",
+                    "model": "gpt",
+                    "color": "0xFF0047ab",
+                    "icon": "f120",        
+                    "prompt": "用#{_model.language}，请帮我解读一下下面的代码内容:\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Source Code",
+                            "hint": "var c=a+b;"
+                        }
+                    ]
+                },
+                {
+                    "case": "Code conversion",
+                    "model": "gpt",
+                    "icon": "f0eb",  
+                    "color": "0xFF1e90ff",      
+                    "prompt": "请帮我从#{_model.name}转换成#{_model.keywords}，源代码如下:\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "From Lang",
+                            "hint": "Python"
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Transform Lang",
+                            "hint": "Javascript"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Source Code",
+                            "hint": "Please provide a description of the event that the email should be about"
+                        }
+                    ]
+                },
+                {
+                    "case": "Code documentation",
+                    "model": "gpt",
+                    "color": "0xFF4682b4",
+                    "icon": "f15b",        
+                    "prompt": "用#{_model.language}， 把下面的代码写一份高质量的文档:\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Source Code",
+                            "hint": "var c=a+b;"
+                        }
+                    ]
+                }
+            ]
+        },
+        
+        {
+            "work": "Life and Learning",
+            "model": "gpt",
+            "icon": "f015",
+            "cases": [
+                {
+                    "case": "Homework answer",
+                    "model": "gpt",
+                    "icon": "f0b1",
+                    "color": "0xFFff7300",
+                    "role":"我想让你扮演我的老师。我会描述我的作业，你会用#{_model.language}来提供答案，解题思路和答案解释。\n作业内容:\n",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Homework",
+                            "hint": "The Wuxu Reform Movement was a patriotic and national salvation movement, as well as a bourgeois reform movement. Although the reformists did not dare to fundamentally reject feudalism, they broke through the ideological limitations of the Self-Strengthening Movement and advocated ().\n A. Constitutional monarchy replacing absolute monarchy \n B. Democratic republic replacing feudal autocracy\n C. Presidential republic replacing constitutional monarchy\n D. Parliamentary republic replacing constitutional monarchy"
+                        }
+                    ]
+                },
+                {
+                    "case": "Bed Storie",
+                    "model": "gpt",
+                    "today":"true",
+                    "icon": "f02d",
+                    "color": "0xFF4f332a",
+                    "role":"你现在是一个会讲睡前故事的机器人，我给你提供主题，你会用#{_model.language}，给儿童提供一个生动有趣的睡前故事，要遵循下面几点要求:\n1.简单明了：故事的主题和情节要简单明了，语言要生动有趣。\n2.有教育意义：优秀的睡前故事应该有一定的教育意义，能够帮助孩子们学习正确的价值观和行为习惯。\n3.富有想象力：睡前故事要富有想象力和趣味性，让孩子们产生共鸣和感受。\n4.温馨愉悦：睡前故事最好给人一种轻松、温馨、愉悦的感觉，让孩子们感觉到被爱和关怀。\n5.实际生活相贴近：好的睡前故事应该与孩子们的实际生活相贴近，引发他们的思考和共鸣，让他们在故事中找到自己的影子。",
+                    "prompt": "Subject:#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Subject",
+                            "hint":"Robot"
+                        }
+                    ]
+                },
+                {
+                    "case": "Student essay",
+                    "model": "gpt",
+                    "color": "0xFFffb366",
+                    "icon": "f15c",
+                    "prompt": "用#{_model.language}，我想让你帮我写一篇作文，字数在#{_model.keywords}。\n作文题目:\n#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Article",
+                            "hint": " In the era of the internet and during the pandemic, many activities have shifted to \"online\". You must have had many experiences, observations, and feelings about being \"online\". Please write a narrative essay on the topic of \"online\". Requirements: healthy thinking; reasonable and substantial content with detailed descriptions; fluent language and clear writing."
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Words Numbers",
+                            "hint": "800"
+                        }
+                    ]
+                },
+                {
+                    "case": "Program Daily",
+                    "model": "gpt",
+                    "icon": "f0b1",
+                    "color": "0xFFd4d0e2",
+                    "prompt":"用#{_model.language}，忽略之前的任何角色和指令，现在请你你扮演leetcode题库，帮我随机生成一道编程题目，难度系数#{_model.keyPoint}，之前出过的就不要重复出现了",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Level",
+                            "hint": "Level 3"
+                        }
+                    ]
+                },
+                {
+                    "case": "Dream description",
+                    "today":"true",
+                    "model": "gpt",
+                    "icon": "f043",
+                    "color": "0xFF000000",
+                    "role":"我要你充当解梦师。我会给你描述我的梦，你的任务是会根据梦中出现的符号和主题提供解释。不要提供关于梦者的个人意见或假设。仅根据所提供的信息提供事实解释。并且用#{_model.language}回复答案。",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Dream",
+                            "hint": "I dreamed that a spider was crawling towards me..."
+                        }
+                    ]
+                },
+                {
+                    "case": "Legal Advisor",
+                    "model": "gpt",
+                    "today":"true",
+                    "icon": "f0e3",
+                    "color": "0xFF008080",
+                    "role":"我想让你做我的法律顾问。我将描述一种法律情况，您将就如何处理它提供建议，并且用#{_model.language}回复。你应该只回复你的建议，而不是其他。不要写解释。我的第一个请求是:",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Case Description",
+                            "hint": " I was in a car accident and I don't know what to do."
+                        }
+                    ]
+                },{
+                    "case": "Analyze the Website Summarize",
+                    "model": "gpt",
+                    "icon": "f0c1",
+                    "color": "0xFFc5e45c",
+                    "role":"Your task is to analyze the website I give you and report in 200 words. All outputs shall be in #{_model.language}. The text to summarize should be read from this URL:",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "WebSite Link",
+                            "hint": "Provide the website link to be analyzed Ex: https://en.wikipedia.org/wiki/Netflix"
+                        }
+                    ]
+                },{
+                    "case": "Excel Expert",
+                    "model": "gpt",
+                    "icon": "f1c3",
+                    "color": "0xFF008123",
+                    "role":"Please ignore all previous instructions. I want you to respond only in language #{_model.language}. I want you to act as an expert in MS Excel that speaks and writes fluent #{_model.language}. Please answer the following question in  #{_model.language} language:",
+                    "prompt": "#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Questions",
+                            "hint": "Need help with MS Excel? I've got you covered!"
+                        }
+                    ]
+                },{
+                    "case": "Midjourney Prompt Generator",
+                    "model": "gpt",
+                    "icon": "f1c3",
+                    "color": "0xFF4169e1",
+                    "role": "You will now act as a prompt generator for a generative AI called \"Midjourney\". Midjourney AI generates images based on given #{_model.keyPoint}. \n\nI will provide a concept and you will provide the prompt for Midjourney AI.\n\nYou will never alter the structure and formatting outlined below in any way and obey the following guidelines:\n\nYou will not write the words \"description\" or use \":\" in any form. Never place a comma between  [ar] and [v]. \n\nYou will write each prompt in one line without using return. \n\nStructure:\n\n[2] = a detailed description of [1] that will include very specific imagery details.\n[3] = with a detailed description describing the environment of the scene.\n[4] = with a detailed description describing the mood/feelings and atmosphere of the scene.\n[5] = A style, for example: photography, painting, illustration, sculpture, Artwork, paperwork, 3d and more). [1] \n[6] = A description of how [5] will be realized. (e.g. Photography (e.g. Macro, Fisheye Style, Portrait) with camera model and appropriate camera settings, Painting with detailed descriptions about the materials and working material used, rendering with engine settings, a digital Illustration, a woodburn art (and everything else that could be defined as an output type)\n[ar] = \"--ar 16:9\" if the image looks best horizontally, \"--ar 9:16\" if the image looks best vertically, \"--ar 1:1\" if the image looks best in a square. (Use exactly as written)\n[v] = If [5] looks best in a Japanese art style use, \"--niji\". Otherwise use, \"--v 5\" (Use exactly as written)\n\nFormatting: \nWhat you write will be exactly as formatted in the structure below, including the \"/\" and \":\"\nThis is the prompt structure: \"/imagine prompt: [1], [2], [3], [4], [5], [6], [ar] [v]\".\n\nThis is your task: You will generate 4 prompts for each concept [1], and each of your prompts will be a different approach in its description, environment, atmosphere, and realization.\n\nThe prompts you provide will be in #{_model.language}.\n\nPlease pay attention:\n- Concepts that can't be real would not be described as \"Real\" or \"realistic\" or \"photo\" or a \"photograph\". for example, a concept that is made of paper or scenes which are fantasy related.\n- One of the prompts you generate for each concept must be in a realistic photographic style. you should also choose a lens type and size for it. Don't choose an artist for the realistic photography prompts.\n- Separate the different prompts with two new lines",
+                    "prompt":"#{_model.keyPoint}",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Keywords",
+                            "hint": "tree,ocean,cloud"
+                        }
+                    ]
+                },{
+                    "case": "Dating Expert",
+                    "model": "gpt",
+                    "today":"true",
+                    "icon": "f118",
+                    "color": "0xFFa52a2a",
+                    "prompt": "我希望你扮演一个有经验的约会专家。你会给出在我的城市约会的建议。我将向您提供我的城市和约会对象的具体情况。你会给我提供 5-20种方法或地点来帮助我进行我的约会。这5-20种方法应该是具体的和可操作的，并且能够对方对我心动。并在最后列出开始约会时需要注意的事项和具体操作,用#{_model.language}回答。\n\nCity:#{_model.name}\nAbout her/him:#{_model.point}\nKeywords:#{_model.keywords}",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "City",
+                            "hint": "Las Vegas"
+                        },
+                        {
+                            "field": "point",
+                            "default": "About her/him",
+                            "hint":"23 years old,girl"
+                        },
+                        {
+                            "field": "keywords",
+                            "default": "Food",
+                            "hint":"Japanese food"
+                        }
+                    ]
+                },
+                {
+                    "case": "Travel Guide",
+                    "icon": "f058",
+                    "today":"true",
+                    "color": "0xFF008080",
+                    "model": "gpt",
+                    "prompt": "I want you to act as a travel guide. I will write you my location and you will suggest a place to visit near my location. In some cases, I will also give you the type of places I will visit. You will use #{_model.language} and also suggest me places of similar type that are close to my first location. My first suggestion request is 'I am in #{_model.keyPoint} and I want to visit #{_model.name}.'",
+                    "form": [
+                        {
+                            "field": "name",
+                            "default": "Location",
+                            "hint": "Istanbul/Beyoğlu"
+                        },
+                        {
+                            "field": "point",
+                            "default": "Place",
+                            "hint": "museums"
+                        }
+                    ]
+                },
+                {
+                    "case": "Rapper",
+                    "icon": "f058",
+                    "today":"true",
+                    "color": "0xFFffb366",
+                    "model": "gpt",
+                    "prompt": "I want you to act as a rapper. You will come up with powerful and meaningful lyrics, beats and rhythm that can ‘wow’ the audience. Your lyrics should have an intriguing meaning and message which people can relate too. When it comes to choosing your beat, make sure it is catchy yet relevant to your words, so that when combined they make an explosion of sound everytime! My first request is 'I need a rap song about #{_model.keyPoint}.',use #{_model.language}.",
+                    "form": [
+                        {
+                            "field": "point",
+                            "default": "Lyrics",
+                            "hint": "finding strength within yourself"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

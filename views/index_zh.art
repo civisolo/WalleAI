@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<!--[if lte IE 8]> <html class="oldie" lang="en"> <![endif]-->
+<!--[if IE 9]> <html class="ie9" lang="en"> <![endif]-->
+<!--[if gt IE 9]><!--> <html lang="en"> <!--<![endif]-->
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+	<meta name="format-detection" content="telephone=no">
+	<link href='http://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
+	<title>Walle - 您的一站式AI助手和浏览器扩展
+	</title>
+	<link rel="stylesheet" href="css/all.css" />
+	<link rel="stylesheet" href="css/screen.css" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="apple-touch-icon" href="images/logo.png">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="apple-mobile-web-app-title" content="Walle">
+	<meta name="keywords" content="writing prompts, writing suggestions, creative writing, efficient writing, writing tips,writing app, writing coach, daily writing prompts,improve writing skills,document generation, AI-powered, professional documents, structured form questioning，字符狂飙, Walle,artificial intelligence, fast, convenient, copywriting, translation, content improvement and correction, content summarization, keyword extraction, creativity, article writing, social media copywriting, video scripting, advertising placement, title generator, personal resume, speechwriting, PPT framework, news reporting, poetry writing, product operation, company operation, programming, legal document ">
+  <meta name="description" content="Embark on a seamless digital experience with Walle, your One Stop AI Assistant, seamlessly integrated as a browser extension for Chrome, Safari, and Edge.">
+  
+	<!-- Favicon -->
+	<link rel="icon" type="image/png" href="images/logo.png"/>
+  
+	<!--[if lt IE 9]>
+		<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+	<![endif]-->
+</head>
+<body>
+<style>
+/* 基本样式，适用于所有设备 */
+img {
+  max-width: 100%; /* 确保图片不会超出容器宽度 */
+  height: auto; /* 使图片根据自身比例缩放 */
+}
+
+/* 针对大屏幕（如电脑）的样式 */
+@media (min-width: 768px) {
+  img {
+    width: 100%; /* 在大屏幕上填充整个宽度 */
+  }
+}
+
+/* 针对小屏幕（如手机）的样式 */
+@media (max-width: 767px) {
+  img {
+    width: 100%; /* 在小屏幕上缩小为 50%宽度 */
+  }
+}
+</style>
+	<div id="wrapper">
+		<div class="wrapper-holder">
+			<div class="header-holder">
+				<header id="header">
+					<a class="logo" href="/">Walle</a>
+					<a class="menu_trigger" href="#">menu</a>
+					<nav id="nav">
+						<ul>
+							<li><a class="active" href="/">Walle</a></li>
+							<li><a  href="#download">Add to Chrome</a></li>
+							<li><a  href="mailto:support@example.com">Support</a></li>
+						</ul>
+					</nav>
+					<div class="clear"></div>
+				</header>
+			</div>
+			<section class="main">
+
+				<div class="content">
+					<h2>欢迎使用Walle</h2>
+					<h1>您的一站式AI助手和浏览器扩展					</h1>
+					<div class="entry">
+						<p><img src="images/1400.png" width="100%" height="100%"  ></p>
+						<p>踏上与Walle一起的无缝数字体验之旅，Walle是您的一站式AI助手，完美集成为Chrome、Safari和Edge的浏览器扩展。</p>
+										<div id="download">
+					<div class="box_download">
+						<a class="btn_download" href="https://chromewebstore.google.com/detail/walle/ifbjejfhoiebphhnkdkenfpjjlkpahnc"><i class="fa-brands fa-chrome"></i> Add <span> to Chrome</span></a>
+					</div>
+					<div class="box_download">
+						<a class="btn_download" target="_blank" href="https://apps.apple.com/us/app/%E5%AD%97%E7%AC%A6%E7%8B%82%E9%A3%99/id1670871900?l=zh"><i class="fa-brands fa-app-store"></i> Download <span> with IOS & Mac</span></a>
+					</div>
+					<div class="box_download">
+						<a class="btn_download"  target="_blank" href="https://play.google.com/store/apps/details?id=com.vgoapp.wordfury"><i class="fa-brands fa-android"></i> Download <span> with Android</span></a>
+					</div>
+
+					<div class="box_download">
+						<a class="btn_download"  target="_blank" href="https://microsoftedge.microsoft.com/addons/detail/walle-ai-copilot-chatbo/ebaogapdlaiphememmkoeefpablfegli"><i class="fa-brands fa-edge"></i> Add <span> to Edge</span></a>
+					</div>
+
+				</div>
+
+					</div>
+
+					<div class="box_iphone horizontal">
+					<iframe style="border: none;" src="https://cards.producthunt.com/cards/posts/440500?v=1" width="100%" height="405" frameborder="0" scrolling="no" allowfullscreen></iframe>
+					</div>
+
+					<ul class="list_post">
+						<li class="li_1">
+							<h4><i class="fa-brands fa-rocketchat"></i> 聊天机器人</h4>
+							<p><img src="images/AI-1.png"></p>
+							<p>Walle不仅仅是一个聊天机器人；它是您的即时问题解决者。随时提问，即刻获得解决方案。同时，您还可以向其他机器人和代理人提出问题，拓宽您的知识领域。
+						</p>
+						</li>
+						<li class="li_2">
+							<h4><i class="fa-solid fa-book"></i> AI阅读器</h4>
+							<p><img src="images/AI-4.png"></p>
+							<p>Walle使阅读变得更智能。您可以概括任何网站内容，与网站进行对话，并使用上下文菜单更好地理解任何文本。							</p>
+						</li>
+						<li class="li_3">
+							<h4><i class="fa-solid fa-feather"></i> AI写手</h4>
+							<p><img src="images/AI-3.png"></p>
+
+							<p>让您的写作更出色，Walle的AI写手能够在几秒内生成人类般的文章和标题。它支持多种写作风格，为电子邮件回复和社交评论提供便捷的撰写辅助。
+							</p>
+						</li>
+						<li class="li_4">
+							<h4><i class="fa-solid fa-file-pdf"></i>聊天PDF</h4>
+							<p><img src="images/AI-2.png"></p>
+
+							<p>通过聊天PDF，您可以上传PDF文档，让Walle进行摘要、翻译并回答问题。同时，它还能帮助您建立私人知识库。
+							</p>
+						</li>
+						<li class="li_5">
+							<h4><i class="fa-solid fa-panorama"></i> 图片创作与图像阅读</h4>
+							<p><img src="images/AI-5.png"></p>
+
+							<p>释放创意，使用Walle的图片创作功能通过纯文本生成图片。您还可以向任何图片提问，并让Walle进行阅读和解释。
+							</p>
+						</li>
+					</ul>
+				</div>
+			</section>
+			<section class="main" style="margin-top: 50px;">
+				<div class="content">
+					<h1>您的数字助手</h1>
+					<div class="entry">
+						<p>Walle不仅是一款AI助手，更是整合在Chrome、Safari和Edge等主流浏览器中的全能工具。无论您身处何地，Walle都将成为您数字生活的得力助手。 </p>
+					</div>
+
+				</div>
+			</section>
+		</div>
+		<footer id="footer">
+			<div class="footer-content">
+				<p class="copy">Copyright 2024 Walle. All rights reserved.</p>
+			</div>
+		</footer>	
+	</div>
+	<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
+	<script type="text/javascript" src="js/main.js"></script>
+	<script type="text/javascript" src="js/jquery.placeholder.js"></script>
+</body>
+</html>

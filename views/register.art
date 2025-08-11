@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1">
+
+    <title>字符狂飙(WordFury)-文档生成应用</title>
+
+    <!-- Loading main css file -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+        integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN"
+        crossorigin="anonymous"></script>
+    <!--[if lt IE 9]>
+		<script src="js/ie-support/html5.js"></script>
+		<script src="js/ie-support/respond.js"></script>
+		<![endif]-->
+    <!-- iOS meta tags & icons -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="字符狂飙">
+    <meta name="keywords"
+        content="writing prompts, writing suggestions, creative writing, efficient writing, writing tips,writing app, writing coach, daily writing prompts, improve writing skills,写作提示，写作建议，创意写作，高效写作，写作技巧，字符狂飙, WordFury, 文档生成, 人工智能, 快速, 简便, 文案编辑, 翻译, 内容改进纠错, 内容摘要, 关键字提取, 创意, 文章撰写, 社交媒体短文案, 视频脚本, 广告投放, 标题生成器, 个人简历, 演讲稿, PPT框架, 新闻报道, 写诗词, 产品运营, 公司运营, 编程, 法律文书">
+    <meta name="description"
+        content="字符狂飙(WordFury)是一款基于人工智能技术的文档生成应用，通过结构化的表单提问，帮助您快速轻松地生成各种类型的专业文档，从商业计划书到个人简历，应有尽有。与传统的文档生成工具相比，字符狂飙更加快速简便，无需了解任何文档生成技巧，让您专注于更重要的事情。快速生成各种专业文档，让您省时省心，专注于更重要的事情。获得定制的写作提示和建议。在字符狂飙的帮助下，您可以更快地写作，并在保持创意的同时提高质量。">
+
+
+
+    <link rel="apple-touch-icon" href="/images/logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/images/logo.png" />
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .site-footer {
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        .social-links div {
+            display: flex;
+            width: 74px;
+            height: 90px;
+            font-size: 14px;
+            text-align: center;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        .social-links div a {
+            display: block;
+            width: 60px;
+            height: 60px;
+            text-align: center;
+            border-radius: 50%;
+            background-color: #e1e1e1;
+            color: #929292;
+            font-size: 28px;
+            padding-top: 10px;
+            -webkit-transition: .3s ease;
+            transition: .3s ease;
+        }
+
+        .social-links a:hover {
+            background-color: #000000;
+            color: black;
+        }
+    </style>
+
+</head>
+
+
+<body>
+    <div class="">
+
+
+        <main class="main-content" id="home">
+            <img src="/images/logo.png" class="mx-auto d-block mb-3" alt="应用图标" />
+            <div class="d-flex align-items-center flex-row container-lg">
+                <p class="mb-3" style="max-width: 600px;margin: 0 auto;text-align: center;">
+                    字符狂飙是一款基于人工智能技术的文档生成应用，通过结构化的表单提问，帮助您快速轻松地生成各种类型的专业文档，从商业计划书到个人简历，应有尽有。与传统的文档生成工具相比，字符狂飙更加快速简便，无需了解任何文档生成技巧，让您专注于更重要的事情。
+                </p>
+            </div>
+            <div class="container-lg ">
+                <div class="card">
+                    <div class="card-body">
+                        <form id="registerForm" action="/users/signup" method="post">
+                            <div class="mb-3">
+                                <label for="inputName" class="form-label">姓名</label>
+                                <input type="text" class="form-control" id="inputName" required name="fullname">
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputEmail" class="form-label">邮箱</label>
+                                <input type="email" class="form-control" id="inputEmail" required name="email"
+                                    value="{{email}}">
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputPassword" class="form-label">密码</label>
+                                <input type="password" class="form-control" id="inputPassword" required name="password">
+                            </div>
+                            <div class="mb-3">
+                                <label for="inputConfirmPassword" class="form-label">确认密码</label>
+                                <input type="password" class="form-control" id="inputConfirmPassword" required>
+                            </div>
+                            <div class="d-grid gap-2">
+                                <input type="hidden" value="{{inviteId}}" name="inviteId" />
+                                <button type="submit" class="btn btn-primary">提交</button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </main> <!-- .main-content -->
+
+        <footer class="site-footer">
+            <div class="container">
+
+                <div class="social-links row justify-content-center my-4">
+                    <div class="col-md">
+                        <a href="https://apps.apple.com/us/app/%E5%AD%97%E7%AC%A6%E7%8B%82%E9%A3%99/id1670871900?l=zh"
+                            target="_blank"><i class="fa-brands fa-app-store"></i></a>iPhone
+                    </div>
+                    <div class="col-md">
+                        <a href="https://apps.apple.com/us/app/%E5%AD%97%E7%AC%A6%E7%8B%82%E9%A3%99/id1670871900?l=zh"
+                            target="_blank"><i class="fab fa-apple"></i></a>MacOS
+                    </div>
+
+                    <div class="col-md">
+                        <a href="https://autobot001.feishu.cn/file/boxcnqxygzBcVcfIgwM5CsFxMX6" target="_blank"><i
+                                class="fa-brands fa-android"></i></a>Android
+                    </div>
+
+                    <div class="col-md">
+                        <a href="https://autobot001.feishu.cn/file/boxcniuZ7P7jDhamZ9sBqc3vUPe" target="_blank"><i
+                                class="fa-brands fa-windows"></i></a>Windows
+                    </div>
+                    <div class="col-md">
+                        <a href="/wordfury" target="_blank"><i class="fa-brands fa-chrome"></i></a>
+                        网页版
+                    </div>
+
+                </div>
+                <div class="colophon">
+                    <p style="text-align: center;">Copyright 2023 WordFurry. <a href="/term.html">使用条款及隐私条款</a> ｜ <a
+                            href="mailto:support@example.com">联系我们</a></p>
+                </div>
+            </div>
+        </footer> <!-- .site-footer -->
+
+    </div>
+
+    <script src="/js/jquery-1.11.1.min.js"></script>
+    <script src="/js/jquery-form/jquery.form.min.js"></script>
+    <script src="/js/plugins.js"></script>
+    <script src="/js/app.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#registerForm").submit(function () {
+                if ($("#inputPassword").val() != $("#inputConfirmPassword").val()) {
+                    alert("两次输入的密码不一致");
+                    return false;
+                }
+                $(this).ajaxSubmit({
+                    success: function (data) {
+                        if (data.error == 'null') {
+                            window.location.href = "/wordfury";
+                        } else {
+                            alert(data.error);
+                        }
+                    },
+                    error: function (data) {
+                        alert("注册失败");
+                    }
+                });
+                return false;
+            })
+        });
+    </script>
+</body>
+
+</html>

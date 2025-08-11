@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,maximum-scale=1">
+
+  <title>字符狂飙(WordFury)-文档生成应用</title>
+
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="字符狂飙">
+  <meta name="keywords"
+    content="字符狂飙, WordFury, 文档生成, 人工智能, 快速, 简便, 文案编辑, 翻译, 内容改进纠错, 内容摘要, 关键字提取, 创意, 文章撰写, 社交媒体短文案, 视频脚本, 广告投放, 标题生成器, 个人简历, 演讲稿, PPT框架, 新闻报道, 写诗词, 产品运营, 公司运营, 编程, 法律文书">
+  <meta name="description"
+    content="字符狂飙(WordFury)是一款基于人工智能技术的文档生成应用，通过结构化的表单提问，帮助您快速轻松地生成各种类型的专业文档，从商业计划书到个人简历，应有尽有。与传统的文档生成工具相比，字符狂飙更加快速简便，无需了解任何文档生成技巧，让您专注于更重要的事情。快速生成各种专业文档，让您省时省心，专注于更重要的事情。">
+
+
+
+  <link rel="apple-touch-icon" href="images/logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f2f2f2;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      width: 500px;
+      flex-direction: column;
+    }
+
+    .input {
+      display: flex;
+
+      width: 100%;
+      margin-bottom: 30px;
+    }
+
+    input[type="text"] {
+      flex: 1;
+      margin-right: 10px;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    textarea {
+      width: 96%;
+      height: 300px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      resize: none;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #4caf50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      padding: 10px 20px;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    button:hover {
+      background-color: #3e8e41;
+    }
+
+    .loading {
+      background-image: url('https://i.stack.imgur.com/hzkzc.gif');
+      background-position: center center;
+      background-size: 20px;
+      background-repeat: no-repeat;
+      padding-left: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="input">
+      <input type="text" placeholder="Amazon product link" id="input"></input>
+      <button id="submit">Submit</button>
+    </div>
+    <textarea id="result" placeholder="Result" readonly></textarea>
+  </div>
+
+  <script src="js/jquery-1.11.1.min.js"></script>
+  <script>
+    $(function () {
+      const input = $('#input');
+      const submit = $('#submit');
+      const result = $('#result');
+      function handleSubmit() {
+        const text = input.val().trim();
+        console.log(text)
+        if (!text) {
+          return;
+        }
+
+        submit.addClass('loading').prop('disabled', true);
+        result.val('Loading...');
+        
+        $.ajax({
+          url: 'http://localhost:8009/amazon/embeddings',
+          method: 'POST',
+          data: {
+            url: text
+          },
+        }).done(function (data) {
+          result.val(data);
+          submit.removeClass('loading').prop('disabled', false);
+        }).fail(function () {
+          result.val('Error occurred.');
+          submit.removeClass('loading').prop('disabled', false);
+        })
+      }
+      submit.on('click', handleSubmit);
+    });
+  </script>
+
+</body>
+
+</html>

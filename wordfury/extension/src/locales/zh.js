@@ -1,0 +1,25 @@
+const translation = {
+    "general":"通用",
+    "sidebarIcon":"侧边栏图标",
+    "sidebarIconAlwaysShow":"始终显示",
+    "sidebarIconAlwaysShowDesc":"使用Walle的最简单方式",
+    "sidebarIconDesc":"通过点击右下角的图标访问Walle侧边栏",
+    "disableSidebarIconWebsites": "禁用侧边栏图标的网站列表",
+    "disableConfirmTitle": "禁用确认",
+    "disableConfirm1": "禁用直到下一次访问",
+    "disableConfirm2": "在此站点禁用",
+    "disableConfirm3": "全局禁用",
+    "disableConfirmTip": "* 您可以在<1>设置界面</1>中重新启用。",
+    "writingAssistant": "写作助手",
+    "ideasForYou": "建议",
+    "tellMeWhatYouWantToWrite": "告诉我要写什么...",
+    "back": "返回",
+    "working": "处理中...",
+    "insert": "插入",
+    "copy": "复制",
+    "sopySuccess": "复制成功",
+    "disableWritingIconWebsites": "禁用写作助手的网站列表",
+    "showWritingIcon": "在所有文本输入中显示写作助手图标",
+}
+
+export default translation;

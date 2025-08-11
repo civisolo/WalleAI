@@ -1,0 +1,199 @@
+{
+    "works":[
+        {"work":"文案编辑","icon":"f1c2","cases":[
+            {"case":"翻译","prompt":"用#{_model.language},并确保内容准确、流畅、可读，且与原文的意思保持一致。请注意：翻译内容应遵循原文的语法和习惯，并考虑文化差异。翻译:\n#{_model.keyPoint} ","form":[
+                {"field":"point","default":"翻译内容","hint":"输入要翻译的内容"}
+                ]},
+            {"case":"内容改进纠错","prompt":"用#{_model.language}，请对给定的文章进行语法检查和修改，以确保内容易于理解，语言流畅，有利于SEO优化。请注意：更改内容应涵盖文章的核心主题，保持内容的准确性，并避免过多的关键词堆砌。\n内容如下:\n\n#{_model.keyPoint}","form":[
+                {"field":"point","default":"文章内容","hint":"输入文章内容"}
+                ]},
+            {"case":"内容摘要","prompt":"用#{_model.language}，帮我生成一份内容摘要，要让#{_model.person}能够理解。内容如下:\n\n#{_model.keyPoint}","form":[
+                {"field":"point","default":"文章内容","hint":"输入文章内容"},
+                {"field":"person","default":"面向人群"}
+
+                ]},
+            {"case":"关键词提取","prompt":"用#{_model.language}，请生成5-30个与给定文章相关的关键词，这些关键词可以用于网站的SEO优化。请确保关键词与文章的主题相关，且关键词的词频高。内容如下:\n\n#{_model.keyPoint}","form":[
+                {"field":"point","default":"文章内容","hint":"输入文章内容"}
+                ]},
+                {"case":"内容丰富","prompt":"用#{_model.language}，把下面的内容变得更丰富:\n\n#{_model.keyPoint}","form":[
+                    {"field":"point","default":"文章内容","hint":"输入文章内容"}
+                    ]}
+        ]},
+        {"work":"创意","icon":"f0eb","cases":[
+            {"case":"头脑风暴","prompt":"用#{_model.language}，以#{_model.name}为主题进行头脑风暴，目的是#{_model.keywords}","form":[
+                {"field":"name","default":"主题内容","hint":"如：公司起名字"},
+                {"field":"keywords","default":"目的","hint":"您可以提出一个具体的问题或背景信息，让我开始为您进行头脑风暴"}
+                ]},
+            {"case":"文章撰写","prompt":"用#{_model.language}，请生成一篇长度为600字-1500字的关于#{_model.name}的博客，内容面向#{_model.keywords}，风格要求#{_model.tone}。主题描述：\n\n#{_model.keyPoint}","form":[
+                {"field":"name","default":"主题","hint":"请明确您想要生成文章的主题"},
+                {"field":"keywords","default":"目标受众","hint":"指出您想要写给什么样的人，比如说技术人员，商业人士等"},
+                {"field":"point","default":"简要概述","hint":"对主题提供更多有用的信息"},
+                {"field":"tone","default":"内容风格"}
+                ]},
+            {"case":"社交媒体短文案","prompt":"用#{_model.language}，生成一篇适合在微博/Twitter/instagram上发布的微博，风格要求#{_model.tone}。主题:#{_model.name}，面向人群：#{_model.keywords}，内容概括为：\n\n#{_model.keyPoint}","form":[
+                {"field":"name","default":"主题","hint":"请明确您想要生成文章的主题"},
+                {"field":"keywords","default":"目标受众","hint":"指出您想要写给什么样的人，比如说技术人员，商业人士等"},
+                {"field":"point","default":"简要概述","hint":"对主题提供更多有用的信息"},
+                {"field":"tone","default":"内容风格"}
+                ]},
+            {"case":"视频脚本","prompt":"用#{_model.language}，请生成一份适合在抖音/TicTok上发布的，关于#{_model.name}的视频脚本，视频时长不超过#{_model.keywords}分钟，风格要求#{_model.tone}，包括#{_model.keyPoint}，并吸引观众的关注。","form":[
+                {"field":"name","default":"主题","hint":"请明确您想要生成视频的主题"},
+                {"field":"keywords","default":"时长","hint":"2(单位为分钟)"},
+                {"field":"point","default":"简要概述","hint":"对主题提供更多有用的信息"},
+                {"field":"tone","default":"内容风格"}
+                ]},
+                {"case":"广告投放","prompt":"用#{_model.language}，面向 #{_model.keywords}人群，撰写一则在 Facebook 上宣传 #{_model.name} 的创意广告：:\n\n产品描述:#{_model.keyPoint}","form":[
+                    {"field":"keywords","default":"面向人群","hint":"白领，家长"},
+                    {"field":"name","default":"产品名称","hint":"AutoBot便携式吸尘器"},
+                    {"field":"point","default":"产品介绍","hint":"AutoBot便携式吸尘器是一款高效的清洁工具，拥有20000pa吸力，可以深入清理车内和家居环境；续航50分钟，方便清洁大面积区域；76000rpm无刷电机，运转平稳高效。"}
+                    ]},
+                {"case":"标题生成器","prompt":"用#{_model.language}，生成3-6个花哨的标题，我会用逗号输入关键字，你会用花哨的标题回复。风格要求:#{_model.tone}\n\n关键词:#{_model.keywords}\n\n补充描述:#{_model.keyPoint}","form":[
+                    {"field":"keywords","default":"关键词","hint":"AutoBot,吸尘器,高速马达,手持式"},
+                    {"field":"point","default":"内容概括","hint":"对内容做一个概括性描述"},
+                    {"field":"tone","default":"内容风格"}
+                    ]},
+            {"case":"个人简历","prompt":"用#{_model.language},把以下内容生成一份专业且详细的简历，包括个人信息，教育背景，工作经验，技能和项目经验等。请确保简历简洁明了，表述流畅，有利于呈现个人能力和经验。 \n\n应聘职位：#{_model.name}\n 个人介绍:\n#{_model.keyPoint} ","form":[
+                {"field":"name","default":"应聘职位","hint":"软件开发工程师"},
+                {"field":"point","default":"个人介绍","hint":"姓名：刘某华 \n毕业于清华大学计算机系，曾在xx智能科技有限公司担任软件研发工程，现任yy科技公司研发总监。擅长各类编程语言和产品设计"}
+                ]},
+            {"case":"演讲稿","prompt":"用#{_model.language}，请生成一份演讲稿，主题为 #{_model.name}，时长约 #{_model.keywords} 分钟。演讲稿应包含以下内容：引言、背景介绍、主要论点、结论和结尾。请确保演讲稿内容简洁明了，逻辑清晰，富有吸引力，有利于向听众传达信息。\n主题描述:\n\n#{_model.keyPoint}","form":[
+                {"field":"name","default":"主题","hint":"让世界更环保"},
+                {"field":"keywords","default":"演讲时长","hint":"30（单位为分钟）"},
+                {"field":"point","default":"主题描述","hint":"对主题提供更多有用的信息"}
+                ]},
+            {"case":"PPT框架","prompt":"用#{_model.language}，请生成一份PPT框架，主题为 #{_model.name}，共 #{_model.keywords} 张幻灯片。PPT框架应包含以下内容：标题页、目录、简要介绍、主要内容和结论。请确保PPT框架内容简洁明了，逻辑清晰，富有吸引力，有利于向听众传达信息。\n主题描述:\n\n#{_model.keyPoint}","form":[
+                {"field":"name","default":"主题","hint":"让世界更环保"},
+                {"field":"keywords","default":"幻灯片数量","hint":"10（单位为张）"},
+                {"field":"point","default":"主题描述","hint":"对主题提供更多有用的信息"}
+                ]},
+            {"case":"新闻报道","prompt":"用#{_model.language}，请生成一份新闻报道，标题为 #{_model.name}，报道内容为 #{_model.keyPoint}。新闻报道应包含以下内容：标题、引言、背景介绍、主要内容、引用、结论和结尾。请确保新闻报道内容简洁明了，逻辑清晰，富有吸引力，有利于向读者传达信息。","form":[
+                {"field":"name","default":"主题","hint":"让世界更环保"},
+                {"field":"point","default":"报道内容","hint":"对报道内容提供更多有用的信息"}
+                ]},
+                {"case":"写诗词","prompt":"用#{_model.language}，写一首押韵的诗关于#{_model.name}。要让#{_model.person}看得懂。","form":[
+                    {"field":"name","default":"主题","hint":"让世界更环保"},
+                    {"field":"person","default":"面向人群"}
+                    ]}
+                
+        ]},
+        {"work":"Email","icon":"f0e0","cases":[
+            {"case":"回复邮件","prompt":"用#{_model.language}，写一封邮件回复源邮件的发送人，回复他在邮件中提出的问题并进行回答，风格要求#{_model.tone}，同时，邮件还应该包含相关信息：#{_model.keywords}。\n\n源邮件内容：\n#{_model.keyPoint}","form":[
+                {"field":"point","default":"邮件内容","hint":"对邮件所要表述的事件做一个描述"},
+                {"field":"keywords","default":"补充信息","hint":"对邮件内容的进行补充或关键词"},
+                {"field":"tone","default":"内容风格"}
+                ]},
+            {"case":"标准邮件","prompt":"用#{_model.language}，生成一份给 某某某 的 #{_model.name} 邮件，风格要求#{_model.tone}，内容包括 #{_model.keyPoint}，邮件还应该包含相关信息：#{_model.keywords}","form":[
+                {"field":"name","default":"邮件标题","hint":"邮件标题或主题"},
+                {"field":"point","default":"邮件内容","hint":"对邮件所要表述的事件做一个描述"},
+                {"field":"keywords","default":"补充信息","hint":"对邮件内容的进行补充或关键词"},
+                {"field":"tone","default":"内容风格"}
+                ]},
+            {"case":"推广邮件","prompt":"用#{_model.language}，生成一份吸引人的主题行和明确的行动呼吁的推销邮件，推销#{_model.name}。强调独特的优势，鼓励收件人采取特定的行动（例如，访问网站，免费试用等），风格要求#{_model.tone}，内容包括 #{_model.keywords}。产品描述：#{_model.keyPoint}","form":[
+                {"field":"name","default":"产品名称","hint":"AutoBot便携式吸尘器"},
+                {"field":"point","default":"产品介绍","hint":"AutoBot便携式吸尘器是一款高效的清洁工具，拥有20000pa吸力，可以深入清理车内和家居环境；续航50分钟，方便清洁大面积区域；76000rpm无刷电机，运转平稳高效。"},
+                {"field":"keywords","default":"补充信息","hint":"对邮件内容的进行补充或关键词"},
+                {"field":"tone","default":"内容风格"}
+                ]},
+            {"case":"开发新客户","prompt":"用#{_model.language}，生成一份开发新客户的邮件，包括一个吸引人的标题，介绍公司的产品/服务，强调其独特的优势，并鼓励收件人采取特定行动（例如访问网站，注册免费试用等）。风格要求#{_model.tone}，内容包括 #{_model.keyPoint}，邮件还应该包含相关信息：#{_model.keywords}","form":[
+                {"field":"name","default":"邮件标题","hint":"邮件标题或主题"},
+                {"field":"point","default":"邮件内容","hint":"对邮件所要表述的事件做一个描述"},
+                {"field":"keywords","default":"补充信息","hint":"对邮件内容的进行补充或关键词"},
+                {"field":"tone","default":"内容风格"}
+                ]},
+            {"case":"新闻报","prompt":"用#{_model.language}，生成一份Newsletter新闻报的邮件，关于#{_model.name}，包括一个吸引人的标题，给出你对内容的看法和分析，并包括鼓励读者了解更多的呼吁行动。。风格要求#{_model.tone}，内容概括 #{_model.keyPoint}，邮件还应该包含相关信息：#{_model.keywords}","form":[
+                {"field":"name","default":"主题","hint":"邮件标题或主题"},
+                {"field":"point","default":"邮件内容","hint":"对邮件所要表述的事件做一个描述"},
+                {"field":"keywords","default":"补充信息","hint":"对邮件内容的进行补充或关键词"},
+                {"field":"tone","default":"内容风格"}
+                ]}
+        ]},
+        {"work":"产品运营","icon":"f54f","cases":[
+            {"case":"产品起名","prompt":"用#{_model.language},根据产品关键词和描述，帮产品起1-10个名字，名字尽可能简洁，贴近互联网,尽可能像一个品牌的名字，可以是英文名或中文名.\n产品关键词:#{_model.keywords}\n产品描述:#{_model.keyPoint}          ","form":[
+                {"field":"keywords","default":"产品关键词","hint":"便捷,手持,无线"},
+                {"field":"point","default":"产品介绍","hint":"AutoBot便携式吸尘器是一款高效的清洁工具，拥有20000pa吸力，可以深入清理车内和家居环境；续航50分钟，方便清洁大面积区域；76000rpm无刷电机，运转平稳高效。"}
+                ]},
+
+            {"case":"产品标题/描述/关键词","prompt":"用#{_model.language}，请生成一份产品的标题和描述，产品名称为  #{_model.name}，主要特征为 #{_model.keyPoint}，产品关键词：#{_model.keywords}。标题应简洁明了，具有吸引力，充分展示产品的特征，语言通俗易懂，有助于向潜在客户传达信息。描述应详细清晰，介绍产品的功能和特点。请同时提取5-20个适合广告投放的关键词，以便于广告投放的更高效推广。","form":[
+                {"field":"name","default":"产品名称","hint":"AutoBot便携式吸尘器"},
+                {"field":"keywords","default":"产品关键词","hint":"便捷,手持,无线"},
+                {"field":"point","default":"产品介绍","hint":"AutoBot便携式吸尘器是一款高效的清洁工具，拥有20000pa吸力，可以深入清理车内和家居环境；续航50分钟，方便清洁大面积区域；76000rpm无刷电机，运转平稳高效。"}
+                ]},
+            {"case":"产品评价","prompt":"用#{_model.language}，请生成一份适合电商平台的产品评价，评价产品名称为  #{_model.name}，主要特征为 #{_model.keyPoint}，产品关键词：#{_model.keywords}。评价内容应具有真实性，既能反映产品的优点，也能反映产品的不足。同时应该体现出您对产品的整体评价。评价应该是简洁明了，容易理解的语言。","form":[
+                {"field":"name","default":"产品名称","hint":"AutoBot便携式吸尘器"},
+                {"field":"keywords","default":"产品关键词","hint":"便捷,手持,无线"},
+                {"field":"point","default":"产品介绍","hint":"AutoBot便携式吸尘器是一款高效的清洁工具，拥有20000pa吸力，可以深入清理车内和家居环境；续航50分钟，方便清洁大面积区域；76000rpm无刷电机，运转平稳高效。"}
+                ]},
+            {"case":"产品广告投放","prompt":"用#{_model.language}，请生成一份针对产品的有创意的广告投放方案，包含1.广告投放的文案、2.视频广告的文案和脚本，3.适合投放的关键词。产品名称为  #{_model.name}，主要特征为 #{_model.keyPoint}，产品关键词：#{_model.keywords}。","form":[
+                {"field":"name","default":"产品名称","hint":"AutoBot便携式吸尘器"},
+                {"field":"keywords","default":"产品关键词","hint":"便捷,手持,无线"},
+                {"field":"point","default":"产品介绍","hint":"AutoBot便携式吸尘器是一款高效的清洁工具，拥有20000pa吸力，可以深入清理车内和家居环境；续航50分钟，方便清洁大面积区域；76000rpm无刷电机，运转平稳高效。"}
+                ]},
+            {"case":"产品说明书","prompt":"用#{_model.language}，请生成一份产品名称为  #{_model.name} 的产品使用说明书，使用说明书应该是详细清楚，消费者容易理解和操作的语言。\n 产品描述为:\n#{_model.keyPoint}","form":[
+                {"field":"name","default":"产品名称","hint":"AutoBot便携式吸尘器"},
+                {"field":"point","default":"产品介绍","hint":"AutoBot便携式吸尘器是一款高效的清洁工具，拥有20000pa吸力，可以深入清理车内和家居环境；续航50分钟，方便清洁大面积区域；76000rpm无刷电机，运转平稳高效。"}
+                ]}
+        ]},
+        {"work":"公司运营","icon":"f1ad","cases":[
+            {"case":"公司介绍","prompt":"用#{_model.language}，生成一份关于我们公司 #{_model.name} 的介绍，包括我们公司的简介，主要业务，目标，成功案例，优势，使用语言简洁明了，适合在官网上发布。 公司简介如下： \n\n#{_model.keyPoint}。","form":[
+                {"field":"name","default":"公司名称","hint":"AutoBot"},
+                {"field":"point","default":"公司介绍","hint":"2011年成立，专注于数码产品，家电产品领域，具备产品设计研发，供应链管理，全渠道IT化运营，生态链资源整合等可持续性成长能力。"}
+                ]},
+            {"case":"招聘描述","prompt":"用#{_model.language}，生成一份针对公司 #{_model.name} 的招聘职位为 #{_model.keywords} 的描述。职位介绍:\n\n#{_model.keyPoint}。","form":[
+                {"field":"keywords","default":"职位名称","hint":"市场运营总监"},
+                {"field":"name","default":"公司名称","hint":"AutoBot"},
+                {"field":"point","default":"职位介绍","hint":"该职位位于伦敦，职责包括市场营销策略制定和执行、客户关系维护以及销售预测分析。任职要求包括 5 年市场营销经验、拥有良好的人际沟通和团队协作能力、熟练使用市场营销工具。"}
+                ]},
+            {"case":"面试问题","prompt":"用#{_model.language}，生成一份面试#{_model.name}的问题，包括对技术能力、团队合作能力、项目管理能力以及未来职业发展目标的询问。\n补充问题:\n\n#{_model.keyPoint}","form":[
+                {"field":"keywords","default":"职位名称","hint":"市场运营总监"},
+                {"field":"point","default":"补充问题","hint":"近期有结婚的打算吗？"}
+                ]}
+        ]},
+
+        {"work":"编程","icon":"f121","cases":[
+            {"case":"代码编写","prompt":"用#{_model.language}，用#{_model.name}编写一段代码，需求是：[#{_model.keyPoint}","form":[
+                {"field":"name","default":"编程语言","hint":"Python | Javascript | Dart"},
+                {"field":"point","default":"需求内容","hint":"我正在编写一个网页，需要实现一个按钮，点击后可以弹出一个提示框，问用户是否确认进行某个操作。"}
+                ]},
+            {"case":"代码解读","prompt":"用#{_model.language}，请帮我解读一下下面的代码内容:\n#{_model.keyPoint}","form":[
+                {"field":"point","default":"源代码","hint":"var c=a+b;"}
+                ]},
+            {"case":"代码转换","prompt":"请帮我从#{_model.name}转换成#{_model.keywords}，源代码如下:\n#{_model.keyPoint}","form":[
+                {"field":"name","default":"源语言","hint":"Python"},
+                {"field":"keywords","default":"转换语言","hint":"Javascript"},
+                {"field":"point","default":"源代码","hint":"对邮件所要表述的事件做一个描述"}
+         ]},
+         {"case":"代码文档","prompt":"用#{_model.language}， 把下面的代码写一份高质量的文档:\n#{_model.keyPoint}","form":[
+            {"field":"point","default":"源代码","hint":"var c=a+b;"}
+            ]}
+        ]},
+        {"work":"法律文书","icon":"f0e3","cases":[
+            {"case":"合同起草","prompt":"用#{_model.language}，请生成一份#{_model.name}合同，其中包括关于[#{_model.keyPoint}，例如付款条款、交付日期等]的详细条款。","form":[
+                {"field":"name","default":"合同类型","hint":"如：销售合同，租赁合同，借款协议"},
+                {"field":"point","default":"合同概括","hint":"对甲方、乙方进行说明，希望合同所提现的主要条款"}
+                ]},
+            {"case":"法律顾问","prompt":"用#{_model.language}，我想让你做我的法律顾问。我将描述一种法律情况，您将就如何处理它提供建议。你应该只回复你的建议，而不是其他。不要写解释。我的第一个请求是:#{_model.keyPoint}","form":[
+                {"field":"point","default":"事件描述","hint":"我出了车祸，我不知道该怎么办。"}
+                ]}
+        ]},
+        {"work":"生活学习","icon":"f015","cases":[
+            {"case":"作业解答","prompt":"用#{_model.language}，我想让你扮演我的老师。我会描述我的作业，你会提供答案，解题思路和答案解释。\n作业内容:\n#{_model.keyPoint}","form":[
+                {"field":"point","default":"作业内容","hint":"戊戌维新运动是一次爱国救亡运动，也是一次资产阶级性质的改良运动，维新派尽管不敢从根本上否定封建主义，但突破了洋务派“中体西用”的思想局限，主张()\nA。君主立宪取代君主专制\nB。民主共和取代封建专制\nC。总统共和取代君主立宪制\nD。议会共和取代君主立宪制"}
+                ]},
+            {"case":"学生作文","prompt":"用#{_model.language}，我想让你帮我写一篇作文，字数在#{_model.keywords}。\n作文题目:\n#{_model.keyPoint}","form":[
+                    {"field":"point","default":"作文题目","hint":"网络时代、疫情期间，很多活动转向“线上”，你一定有不少关于“在线”的经历、见闻和感受。请以“在线”为题目，写一篇记叙文。要求：思想健康；内容合理、充实，有细节描写；语言流畅，书写清晰。"},
+                    {"field":"keywords","default":"作文字数","hint":"800"}
+                    ]},
+            {"case":"周公解梦","prompt":"用#{_model.language}，我要你充当解梦师。我会给你描述我的梦，你会根据梦中出现的符号和主题提供解释。不要提供关于梦者的个人意见或假设。仅根据所提供的信息提供事实解释。\n我昨天做的梦是:#{_model.keyPoint}","form":[
+                {"field":"point","default":"梦境描述","hint":"梦到了一个蜘蛛在爬向我。。。"}
+                ]},
+            {"case":"虚拟医生","prompt":"用#{_model.language}，我想让你扮演虚拟医生。我会描述我的症状，你会提供诊断和治疗方案。只回复你的诊疗方案，其他不回复。不要写解释。\n症状:#{_model.keyPoint}","form":[
+                {"field":"point","default":"症状","hint":"最近几天我一直感到头痛和头晕"}
+                ]}
+        ]}
+
+    ]
+}
+
+
+
+   

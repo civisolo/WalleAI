@@ -1,0 +1,14 @@
+#!/bin/bash
+set -e
+
+echo "Starting Python server..."
+
+pip3 install virtualenv
+python3 -m virtualenv venv
+source venv/bin/activate
+pip3 install -r requirements.txt
+if [ "$1" == "dev" ]; then
+  python3 main.py
+else
+  nohup python3 main.py >>/var/log/wordfurry/out.log 2>&1 &
+fi

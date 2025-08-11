@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Reset</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+  <!-- Custom CSS -->
+  <style>
+    body {
+      padding-top: 50px;
+    }
+    .form-signin {
+      max-width: 330px;
+      padding: 15px;
+      margin: 0 auto;
+    }
+    .form-signin .form-control {
+      position: relative;
+      box-sizing: border-box;
+      height: auto;
+      padding: 10px;
+      font-size: 16px;
+    }
+    .form-signin input[type="email"] {
+      margin-bottom: 10px;
+    }
+    .form-signin input[type="password"] {
+      margin-bottom: 20px;
+    }
+    .btn.btn-lg.btn-primary.btn-block {
+      margin-top: 10px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <form class="form-signin" action="/users/changePassword" method="POST">
+      <h2 class="form-signin-heading">Password Reset</h2>
+      <input type="email" name="email" class="form-control" placeholder="Email address"  readonly="true" value="{{email}}" required >
+      <input type="password" name="password" class="form-control" placeholder="New password" required autofocus>
+            <input type="hidden" name="uid" value="{{hashid}}">
+
+      <button class="btn btn-lg btn-primary btn-block" type="submit">Reset Password</button>
+    </form>
+  </div>
+  <!-- jQuery -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+  <!-- Bootstrap JavaScript -->
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+</body>
+</html>

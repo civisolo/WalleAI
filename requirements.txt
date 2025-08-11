@@ -1,0 +1,10 @@
+tiktoken
+pandas
+openai
+numpy
+flask
+llama_index==0.4.34
+langchain==0.0.118
+docx2txt
+PyPDF2
+gevent

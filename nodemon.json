@@ -1,0 +1,9 @@
+{
+    "verbose": true,
+    "watch": [
+        "app.js",
+        "db.js",
+        "routes/",
+        "bin/"
+      ]
+}

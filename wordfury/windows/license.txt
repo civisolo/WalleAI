@@ -1,0 +1,28 @@
+﻿Agreement
+Copyright (C) Walle. all rights reserved.
+Thank you for using our Character Rush app. This License Agreement (the "Agreement") is a contract between you (an individual or organization) and Walle ("we") and sets out your rights and obligations when using our applications.
+
+Authorize
+We authorize you to use the Character Rush application subject to the following conditions:
+(a) You may only use the Application to generate professional documents of various types;
+(b) you may not change, copy, distribute, transmit or otherwise exploit any part of the Application;
+(c) You shall not reverse engineer, decompile, disassemble or otherwise modify the Application by any means;
+(d) You may not use the Application for illegal purposes or in any way that violates applicable laws and regulations.
+
+Disclaimer
+The Character Rush application we provide is provided "as is". We do not guarantee the suitability, accuracy, reliability, completeness, security or error-free nature of the Application. We will not be liable for any direct, indirect, special or consequential damages arising out of the use of or inability to use the application.
+
+Rights reserved
+We reserve the right to modify, update, discontinue or discontinue the App at any time without prior notice to you. We also reserve the right to terminate your right to use the Application in accordance with the provisions of this Agreement.
+
+Applicable law
+This Agreement is governed by applicable laws and regulations, and any disputes will be submitted to the appropriate court for resolution.
+
+Complete Agreement
+This Agreement constitutes the entire agreement between you and us with respect to your use of the Application, superseding all prior agreements and communications, whether oral or written. If any provision of this Agreement is held to be invalid or unenforceable, that provision shall be struck and the remaining provisions shall continue in effect.
+
+If you have any questions about this Agreement, please contact us.
+
+Walle
+
+Date: 2024/03/01
